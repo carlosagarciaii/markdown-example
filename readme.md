@@ -2,4 +2,4 @@
 
 Please feel free to explore.
 
-Please click here to go to Folder 1
+Please click here to go to [[Folder1/readme|readme]]

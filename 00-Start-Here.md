@@ -14,4 +14,8 @@ every link is a relative path.
 7. [Daily Notes](03-Workflows/01-Daily-Notes.md)
 8. [Templates](03-Workflows/02-Templates.md)
 
+## NOTE: 
+
+This help was AI generated to serve as a place holder and has not been reviewed by a human. 
+
 Reference: [Cheat Sheet](04-Reference/Syntax-Cheat-Sheet.md) · [Git Workflow](04-Reference/Git-Workflow.md)
